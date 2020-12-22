@@ -3,7 +3,9 @@
 ## 简介
 
 程序名称：CSS Sprites 样式生成工具(bg2css)
+
 主要功能：方便使用CSS Sprites时对图片生成样式
+
 作者：GhostZhang
 
 官方网址：https://www.cssforest.org/2019/02/17/CSS-Sprites-样式生成工具.html
