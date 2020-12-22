@@ -6,7 +6,7 @@
 主要功能：方便使用CSS Sprites时对图片生成样式
 作者：GhostZhang
 
-官方网址：https://www.cssforest.org/2019/02/17/CSS-Sprites-%E6%A0%B7%E5%BC%8F%E7%94%9F%E6%88%90%E5%B7%A5%E5%85%B7.html
+官方网址：https://www.cssforest.org/2019/02/17/CSS-Sprites-样式生成工具.html
 
 ## 界面
 主界面
